@@ -1,0 +1,1 @@
+CPU benchmark and CPU/CUDA smoke tests passed. No GPU latency comparison, STOI, PESQ or waveform autoencoder. Training resumes weights with fresh optimizer. Synthetic echo is a single delay. Shared dependencies used for wheel check.

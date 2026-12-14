@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=77"]
+build-backend="setuptools.build_meta"
+[project]
+name="audioclean"
+version="1.0.0"
+requires-python=">=3.10"
+readme="README.md"
+license="MIT"
+dependencies=["torch>=2.6","numpy","psutil","safetensors","soundfile"]
+[project.optional-dependencies]
+dev=["build","ruff","pytest","pytest-cov","matplotlib"]
+[project.scripts]
+audioclean="audioclean:main"
+[tool.ruff.lint]
+ignore=["F403","F405","B023","BLE001"]
